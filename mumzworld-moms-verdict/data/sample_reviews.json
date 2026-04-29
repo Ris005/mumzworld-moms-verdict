@@ -1,0 +1,30 @@
+{
+  "product": {
+    "id": "MW-12345",
+    "name": "Chicco Bravo Trio Travel System",
+    "category": "Travel Systems & Strollers",
+    "price_aed": 1299
+  },
+  "reviews": [
+    { "id": 1, "rating": 5, "text": "Absolutely love this stroller! Assembly was easy, took about 20 minutes. The car seat clicks in perfectly and my newborn looks so comfortable. Highly recommend for new moms.", "verified": true, "helpful_votes": 45 },
+    { "id": 2, "rating": 4, "text": "Great travel system overall. The stroller folds easily with one hand which is a lifesaver when you're holding the baby. The basket underneath is spacious. Only minus is it's a bit heavy.", "verified": true, "helpful_votes": 32 },
+    { "id": 3, "rating": 2, "text": "The canopy is too small, doesn't provide enough shade in Dubai sun. Also the wheels don't handle sand well at all. Disappointed for this price.", "verified": true, "helpful_votes": 28 },
+    { "id": 4, "rating": 5, "text": "Best purchase I made for my baby! Used it from birth until 18 months. The infant insert kept my newborn snug. Easy to clean the fabrics too.", "verified": true, "helpful_votes": 41 },
+    { "id": 5, "rating": 3, "text": "Decent stroller but customer service was unhelpful when I had an issue with the harness buckle. The stroller itself is okay, nothing special for the price.", "verified": false, "helpful_votes": 12 },
+    { "id": 6, "rating": 5, "text": "Perfect for mall trips! Fits through doorways easily, glides smoothly on marble floors. The carry handle on the car seat is comfortable even for longer walks.", "verified": true, "helpful_votes": 37 },
+    { "id": 7, "rating": 1, "text": "Received a damaged item. The frame was bent on arrival. Still waiting for replacement after 3 weeks. Very frustrating experience.", "verified": true, "helpful_votes": 19 },
+    { "id": 8, "rating": 4, "text": "Love how the car seat can be used rear-facing in the car until 13kg. My 2 year old still fits comfortably. Worth the investment.", "verified": true, "helpful_votes": 29 },
+    { "id": 9, "rating": 5, "text": "الكارت سيت رائع جداً وسهل التركيب في السيارة. البيبي محاط بأمان تام. أنصح به بشدة لكل أم جديدة.", "verified": true, "helpful_votes": 33 },
+    { "id": 10, "rating": 4, "text": "عربية ممتازة وخفيفة الوزن. سهلة الطي بيد واحدة وهذا مهم جداً عند حمل الطفل. السلة الخاصة بالتخزين كبيرة وعملية.", "verified": true, "helpful_votes": 27 },
+    { "id": 11, "rating": 2, "text": "الشمسية صغيرة جداً لا تحمي من شمس الإمارات القوية. اضطررت لشراء شمسية إضافية.", "verified": true, "helpful_votes": 22 },
+    { "id": 12, "rating": 5, "text": "أفضل نظام تنقل اشتريته لطفلي. من الولادة حتى عمر سنة ونصف استخدمناه يومياً. المقعد مريح والقماش سهل التنظيف.", "verified": true, "helpful_votes": 38 },
+    { "id": 13, "rating": 5, "text": "The suspension on this is incredible. We live near the beach and while it struggles a bit on deep sand, it handles the boardwalk perfectly. My son sleeps through entire walks.", "verified": true, "helpful_votes": 44 },
+    { "id": 14, "rating": 3, "text": "It's okay. Nothing extraordinary. The cup holder is flimsy and broke after 2 months. The sunshade is definitely too small for the GCC sun. Expected better quality at this price point.", "verified": true, "helpful_votes": 18 },
+    { "id": 15, "rating": 4, "text": "The reversible seat is a game changer! Baby can face me or face outward. My 8 month old loves looking around now. Wish the storage basket was a tiny bit deeper.", "verified": true, "helpful_votes": 25 },
+    { "id": 16, "rating": 5, "text": "Bought this as a gift for my sister and she absolutely loves it. The whole system comes in one box, assembly instructions are clear with pictures. No tools required!", "verified": false, "helpful_votes": 16 },
+    { "id": 17, "rating": 1, "text": "Wheel broke after 4 months of light use. Very disappointed. For AED 1299 I expected much better durability.", "verified": true, "helpful_votes": 31 },
+    { "id": 18, "rating": 5, "text": "I was nervous buying a travel system for the first time but this was so easy. The YouTube tutorial helped but honestly you barely need it. Everything clicks together intuitively.", "verified": true, "helpful_votes": 21 },
+    { "id": 19, "rating": 4, "text": "Great for everyday use around Abu Dhabi. Handles the heat well (keep it in AC when not in use obviously). The infant car seat base installation was straightforward with clear instructions.", "verified": true, "helpful_votes": 26 },
+    { "id": 20, "rating": 5, "text": "مثالي للاستخدام اليومي في المولات والمناطق المفروشة. بيتحرك بسلاسة على الأرضيات الملساء. المقبض مريح للاستخدام الطويل.", "verified": true, "helpful_votes": 30 }
+  ]
+}
